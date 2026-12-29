@@ -7,7 +7,8 @@ class Solution:
                 a[i] =1
             else:
                 a[i] +=1
-        b = max(a, key = a.get)
+
+        b = max(a, key=a.get)
         return b
         
 
