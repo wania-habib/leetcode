@@ -4,9 +4,16 @@ class Solution:
 
         for i in strs:
             b = "".join(sorted(i))
+
             if b not in a:
                 a[b] = [i]
             else:
                 a[b].append(i)
-        return list(a.values())
 
+        return list(a.values())
+        
+
+            
+
+
+        
