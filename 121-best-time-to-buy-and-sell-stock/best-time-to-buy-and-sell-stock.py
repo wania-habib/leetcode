@@ -3,7 +3,7 @@ class Solution:
         min_p = pri[0]
         max_pro = 0
 
-        for i in range(1, len(pri)):
+        for i in range(len(pri)):
             price = pri[i]
             diff = price - min_p
             max_pro = max(max_pro, diff)
